@@ -1,0 +1,9 @@
+# Showcase repo: only README, screenshots and the project PDF are published.
+# Everything else (source code) is ignored on purpose.
+/*
+!/README.md
+!/.gitignore
+!/screenshots/
+!/docs/
+/docs/*
+!/docs/Flare-Detection-Vision-AI.pdf
